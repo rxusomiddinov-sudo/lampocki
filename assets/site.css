@@ -276,3 +276,24 @@ button{font-family:inherit}
   .reserve-info,.reserve-form{padding:28px}
   .footer-grid{grid-template-columns:1fr}
 }
+
+/* Images & Lucide icons */
+.dish-thumb { overflow: hidden; padding: 0; position: relative; }
+.dish-thumb img, .tile img, .hero-art .dish img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+  display: block;
+}
+.hero-art .dish { overflow: hidden; border-radius: 50%; }
+.tile { overflow: hidden; padding: 0; }
+.testi-who .av img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+.lucide { width: 18px; height: 18px; stroke-width: 2; vertical-align: middle; flex-shrink: 0; }
+.admin-link, .btn, .form-success { display: inline-flex; align-items: center; gap: 6px; }
