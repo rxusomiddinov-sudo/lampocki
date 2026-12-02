@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sedap — Zamonaviy Restoran</title>
+<meta name="description" content="Sedap — mazali taomlar, tez yetkazib berish va qulay stol band qilish. Zamonaviy restoran sayti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home">
+      <span class="logo">🍃</span>
+      <span>Sedap<small>Restaurant</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#menu">Menyu</a>
+      <a href="#about">Biz haqimizda</a>
+      <a href="#reserve">Band qilish</a>
+      <a href="#reviews">Sharhlar</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="admin-link" href="admin/index.html">⚙️ <span>Admin panel</span></a>
+      <a class="btn btn-primary" href="#reserve">Stol band qilish</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Halol va yangi taomlar</span>
+        <h1>Har kuni <em>mazali</em> taomlar tayyorlaymiz</h1>
+        <p>Sedap — zamonaviy restoran. Mahalliy fermerlardan olingan yangi masalliqlar, tajribali oshpazlar va sizni kutayotgan iliq muhit.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#reserve">Stol band qilish →</a>
+          <a class="btn btn-ghost" href="#menu">Menyuni ko'rish</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>120+</b><span>Taom turlari</span></div>
+          <div class="stat"><b>4.9</b><span>Mijoz reytingi</span></div>
+          <div class="stat"><b>25min</b><span>Yetkazib berish</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="plate">
+          <span class="ring"></span>
+          <span class="leaf a">🌿</span>
+          <span class="leaf b">🍅</span>
+          <span class="dish">🍝</span>
+        </div>
+        <div class="float f1"><span class="ic" style="background:#FFF3D6">⭐</span><div>4.9 / 5<small>2.4k sharh</small></div></div>
+        <div class="float f2"><span class="ic" style="background:#E4F1EB">🚚</span><div>Bepul yetkazish<small>30 daqiqagacha</small></div></div>
+        <div class="float f3"><span class="ic" style="background:#FBE0D8">🌿</span><div>Yangi masalliq<small>Har kuni</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap row">
+      <span>Yangi masalliqlar</span>
+      <span>Tez yetkazib berish</span>
+      <span>100% halol</span>
+      <span>Professional oshpazlar</span>
+      <span>Qulay narxlar</span>
+    </div>
+  </div>
+
+  <section class="section" id="menu">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Mashhur taomlar</span>
+        <h2>Mijozlarimiz eng ko'p tanlagan</h2>
+        <p>Har bir taom yangi mahsulotlardan, buyurtma asosida tayyorlanadi.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="dish-card">
+          <div class="dish-thumb"><span class="tag">Mashhur</span><button class="fav">♡</button><span class="emo">🍝</span></div>
+          <div class="dish-body">
+            <div class="row"><div><h3>Alfredo Pasta</h3><div class="rate"><b>★</b> 4.9 · 320 sharh</div></div></div>
+            <p>Qaymoqli sous, tovuq go'shti va parmezan pishlog'i bilan.</p>
+            <div class="dish-foot"><span class="price">$12 <small>/ porsiya</small></span><button class="add">+ Qo'shish</button></div>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-thumb"><span class="tag">Yangi</span><button class="fav">♡</button><span class="emo">🍔</span></div>
+          <div class="dish-body">
+            <div class="row"><div><h3>Sedap Burger</h3><div class="rate"><b>★</b> 4.8 · 268 sharh</div></div></div>
+            <p>Marinadlangan mol go'shti, cheddar va maxsus sous.</p>
+            <div class="dish-foot"><span class="price">$9 <small>/ porsiya</small></span><button class="add">+ Qo'shish</button></div>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-thumb"><button class="fav">♡</button><span class="emo">🍕</span></div>
+          <div class="dish-body">
+            <div class="row"><div><h3>Margherita Pizza</h3><div class="rate"><b>★</b> 4.7 · 412 sharh</div></div></div>
+            <p>Yupqa xamir, pomidor sousi va yangi bazilik.</p>
+            <div class="dish-foot"><span class="price">$11 <small>/ porsiya</small></span><button class="add">+ Qo'shish</button></div>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-thumb"><span class="tag">Sog'lom</span><button class="fav">♡</button><span class="emo">🥗</span></div>
+          <div class="dish-body">
+            <div class="row"><div><h3>Sezar Salat</h3><div class="rate"><b>★</b> 4.9 · 190 sharh</div></div></div>
+            <p>Krispi salat, tovuq, parmezan va krutonlar.</p>
+            <div class="dish-foot"><span class="price">$8 <small>/ porsiya</small></span><button class="add">+ Qo'shish</button></div>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-thumb"><button class="fav">♡</button><span class="emo">🍣</span></div>
+          <div class="dish-body">
+            <div class="row"><div><h3>Sushi Set</h3><div class="rate"><b>★</b> 4.8 · 156 sharh</div></div></div>
+            <p>Yangi losos, avokado va guruchdan tayyorlangan set.</p>
+            <div class="dish-foot"><span class="price">$18 <small>/ set</small></span><button class="add">+ Qo'shish</button></div>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-thumb"><span class="tag">Shirin</span><button class="fav">♡</button><span class="emo">🍰</span></div>
+          <div class="dish-body">
+            <div class="row"><div><h3>Cheesecake</h3><div class="rate"><b>★</b> 5.0 · 240 sharh</div></div></div>
+            <p>Yumshoq krem pishloq va malina sousi bilan.</p>
+            <div class="dish-foot"><span class="price">$6 <small>/ porsiya</small></span><button class="add">+ Qo'shish</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-visual">
+        <div class="tile t1">👨‍🍳</div>
+        <div class="tile t2">🥘</div>
+        <div class="tile t3">🍷</div>
+        <div class="badge"><b>12</b><span>Yillik tajriba</span></div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">Biz haqimizda</span>
+        <h2>Mehmondo'stlik va mazali taom — bir joyda</h2>
+        <p>2014-yildan buyon Sedap oilaviy restorani sifat va didni birinchi o'ringa qo'yib keladi. Bizning oshpazlar har bir taomni mehr bilan tayyorlaydi.</p>
+        <ul class="feature-list">
+          <li><span class="tick">✓</span><div><b>Yangi mahalliy masalliqlar</b><span>Har kuni fermerlardan to'g'ridan-to'g'ri yetkazib olinadi.</span></div></li>
+          <li><span class="tick">✓</span><div><b>Tez va qulay xizmat</b><span>Buyurtma 25 daqiqa ichida tayyor bo'ladi.</span></div></li>
+          <li><span class="tick">✓</span><div><b>Zamonaviy interyer</b><span>Oilaviy kechalar va do'stlar davrasi uchun qulay.</span></div></li>
+        </ul>
+        <a class="btn btn-coral" href="#reserve">Bugun tashrif buyuring</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reserve" id="reserve">
+    <div class="wrap">
+      <div class="reserve-card">
+        <div class="reserve-info">
+          <span class="eyebrow">Rezervatsiya</span>
+          <h2>Stolingizni hoziroq band qiling</h2>
+          <p>Quyidagi formani to'ldiring — admin panelimizdagi buyurtmalar bilan avtomatik bog'lanadi.</p>
+          <div class="info-line"><span class="ic">📍</span><div><b>Manzil</b><span>Amir Temur ko'chasi 42, Toshkent</span></div></div>
+          <div class="info-line"><span class="ic">🕒</span><div><b>Ish vaqti</b><span>Har kuni 09:00 — 23:00</span></div></div>
+          <div class="info-line"><span class="ic">📞</span><div><b>Telefon</b><span>+998 90 123 45 67</span></div></div>
+        </div>
+        <div class="reserve-form">
+          <h3>Band qilish formasi</h3>
+          <p>Ma'lumotlaringizni kiriting, biz siz bilan bog'lanamiz.</p>
+          <form id="reserveForm">
+            <div class="grid-2">
+              <div class="field"><label>Ismingiz</label><input type="text" placeholder="Ali Valiyev" required></div>
+              <div class="field"><label>Telefon</label><input type="tel" placeholder="+998 90 000 00 00" required></div>
+            </div>
+            <div class="grid-2">
+              <div class="field"><label>Sana</label><input type="date" required></div>
+              <div class="field"><label>Vaqt</label><input type="time" required></div>
+            </div>
+            <div class="grid-2">
+              <div class="field"><label>Mehmonlar soni</label>
+                <select><option>1 kishi</option><option selected>2 kishi</option><option>3 kishi</option><option>4 kishi</option><option>5+ kishi</option></select>
+              </div>
+              <div class="field"><label>Telefon turi</label>
+                <select><option>Asosiy zal</option><option>Terrasa</option><option>VIP xona</option></select>
+              </div>
+            </div>
+            <div class="field"><label>Izoh</label><textarea rows="2" placeholder="Qo'shimcha istaklar..."></textarea></div>
+            <button class="btn btn-primary" type="submit" style="width:100%">Band qilishni tasdiqlash</button>
+            <div class="form-note">* Formani yuborish orqali siz shartlarga rozilik bildirasiz.</div>
+            <div class="form-success" id="formSuccess">✅ Rahmat! Buyurtmangiz qabul qilindi. Tez orada siz bilan bog'lanamiz.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section testi" id="reviews">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Sharhlar</span>
+        <h2>Mijozlarimiz nima deydi</h2>
+        <p>2,400 dan ortiq mijoz bizga ishonch bildirgan.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Taomlar juda mazali, xizmat tez. Oilam bilan tez-tez tashrif buyuramiz."</p>
+          <div class="testi-who"><span class="av">👩</span><div><b>Dilnoza Karimova</b><span>Doimiy mijoz</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Burgerlari shahardagi eng yaxshisi. Yetkazib berish ham juda tez."</p>
+          <div class="testi-who"><span class="av">👨</span><div><b>Javohir Tursunov</b><span>Food blogger</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Interyer chiroyli, xodimlar mehmondo'st. Tug'ilgan kun uchun ajoyib joy."</p>
+          <div class="testi-who"><span class="av">👩‍🦰</span><div><b>Madina Yusupova</b><span>Mijoz</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-inner">
+        <h2>Bugun mazali taomdan zavqlaning</h2>
+        <p>Stol band qiling yoki onlayn buyurtma bering. Admin panel orqali buyurtmalarni boshqaring.</p>
+        <div class="hero-cta">
+          <a class="btn btn-coral" href="#reserve">Stol band qilish</a>
+          <a class="btn btn-ghost" href="admin/index.html" style="color:#fff;border-color:rgba(255,255,255,.3)">Admin panelga o'tish</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#home"><span class="logo">🍃</span><span>Sedap<small>Restaurant</small></span></a>
+        <p>Zamonaviy restoran — mazali taomlar, tez yetkazib berish va mehmondo'stlik.</p>
+        <div class="socials"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">▶️</a></div>
+      </div>
+      <div>
+        <h4>Bo'limlar</h4>
+        <ul><li><a href="#home">Bosh sahifa</a></li><li><a href="#menu">Menyu</a></li><li><a href="#about">Biz haqimizda</a></li><li><a href="#reserve">Band qilish</a></li></ul>
+      </div>
+      <div>
+        <h4>Xizmatlar</h4>
+        <ul><li><a href="#">Yetkazib berish</a></li><li><a href="#">Ketering</a></li><li><a href="#">Tadbirlar</a></li><li><a href="admin/index.html">Admin panel</a></li></ul>
+      </div>
+      <div>
+        <h4>Aloqa</h4>
+        <ul>
+          <li>📍 Amir Temur ko'chasi 42</li>
+          <li>📞 +998 90 123 45 67</li>
+          <li>✉️ hello@sedap.uz</li>
+          <li>🕒 09:00 — 23:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sedap Restaurant. Barcha huquqlar himoyalangan.</span>
+      <span>Admin panel: <a href="admin/index.html" style="color:#fff">admin/index.html</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  document.getElementById('reserveForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const ok = document.getElementById('formSuccess');
+    ok.classList.add('show');
+    e.target.querySelectorAll('input, select, textarea').forEach(el => el.value = '');
+    setTimeout(() => ok.classList.remove('show'), 6000);
+  });
+
+  document.querySelectorAll('.add').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const old = btn.textContent;
+      btn.textContent = '✓ Qo\'shildi';
+      btn.style.background = '#155C43';
+      setTimeout(() => { btn.textContent = old; btn.style.background = ''; }, 1400);
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.textContent = btn.textContent === '♡' ? '♥' : '♡';
+      btn.style.color = btn.textContent === '♥' ? '#F26B4A' : '';
+    });
+  });
+</script>
+</body>
+</html>
